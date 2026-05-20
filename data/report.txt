@@ -1,0 +1,5 @@
+[3] Neuromancer by William Gibson — $14.99 (5 in stock)
+[1] Dune by Frank Herbert — $18.99 (3 in stock)
+[5] Clean Code by Robert Martin — $30 (4 in stock)
+
+Total inventory value: $251.92
